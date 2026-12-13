@@ -1,0 +1,308 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "p2_table_sec",
+  "position": {
+    "x": 32,
+    "y": 694,
+    "z": 30,
+    "height": 310,
+    "width": 1856,
+    "tabOrder": 30
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "enterprisepulse_v1 asuse_l02_v1"
+                    }
+                  },
+                  "Property": "Sector Label"
+                }
+              },
+              "queryRef": "enterprisepulse_v1 asuse_l02_v1.Sector Label",
+              "nativeQueryRef": "Sector Label",
+              "displayName": "Sector"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "enterprisepulse_v1 asuse_l02_v1"
+                    }
+                  },
+                  "Property": "sec"
+                }
+              },
+              "queryRef": "enterprisepulse_v1 asuse_l02_v1.sec",
+              "nativeQueryRef": "sec",
+              "displayName": "sec Code"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "enterprisepulse_v1 asuse_l02_v1"
+                    }
+                  },
+                  "Property": "Total Records"
+                }
+              },
+              "queryRef": "enterprisepulse_v1 asuse_l02_v1.Total Records",
+              "nativeQueryRef": "Total Records",
+              "displayName": "Total Records"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "enterprisepulse_v1 asuse_l02_v1"
+                    }
+                  },
+                  "Property": "Computer Users"
+                }
+              },
+              "queryRef": "enterprisepulse_v1 asuse_l02_v1.Computer Users",
+              "nativeQueryRef": "Computer Users",
+              "displayName": "Computer Users"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "enterprisepulse_v1 asuse_l02_v1"
+                    }
+                  },
+                  "Property": "Computer Adoption %"
+                }
+              },
+              "queryRef": "enterprisepulse_v1 asuse_l02_v1.Computer Adoption %",
+              "nativeQueryRef": "Computer Adoption %",
+              "displayName": "Computer Adoption %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "enterprisepulse_v1 asuse_l02_v1"
+                    }
+                  },
+                  "Property": "Internet Users"
+                }
+              },
+              "queryRef": "enterprisepulse_v1 asuse_l02_v1.Internet Users",
+              "nativeQueryRef": "Internet Users",
+              "displayName": "Internet Users"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "enterprisepulse_v1 asuse_l02_v1"
+                    }
+                  },
+                  "Property": "Internet Adoption %"
+                }
+              },
+              "queryRef": "enterprisepulse_v1 asuse_l02_v1.Internet Adoption %",
+              "nativeQueryRef": "Internet Adoption %",
+              "displayName": "Internet Adoption %"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "enterprisepulse_v1 asuse_l02_v1"
+                  }
+                },
+                "Property": "Total Records"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F2942'"
+                    }
+                  }
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E2E8F0'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Rural vs Urban Summary Table'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F2942'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "13D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segoe UI Semibold'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

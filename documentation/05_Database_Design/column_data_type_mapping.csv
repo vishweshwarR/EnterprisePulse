@@ -1,0 +1,24 @@
+source_column,source_description,mysql_column,mysql_data_type,nullable,required_reason,key_or_index_role
+fsu,FSU Serial No.,fsu,CHAR(5),NOT NULL,Candidate composite business key
+sch,Schedule,sch,CHAR(3),NOT NULL,Candidate composite business key
+sec,Sector,sec,CHAR(1),NOT NULL,Candidate key and rural/urban analysis
+nssreg,NSS-Region,nssreg,CHAR(3),NOT NULL,Candidate key and state derivation
+dist,District,dist,CHAR(2),NOT NULL,Candidate composite business key
+strm,Stratum,strm,CHAR(2),NOT NULL,Candidate composite business key
+sstrm,Sub-stratum,sstrm,CHAR(2),NOT NULL,Candidate composite business key
+subrnd,Sub-Round,subrnd,CHAR(1),NOT NULL,Candidate composite business key
+sro,FOD-Sub-Region,sro,CHAR(4),NOT NULL,Candidate composite business key
+segno,"Segment no. (1, 2 or 9)",segno,CHAR(1),NOT NULL,Candidate composite business key
+sss,Second-stage-stratum no.,sss,CHAR(2),NOT NULL,Candidate composite business key
+estno,Sample establishment no.,estno,CHAR(3),NOT NULL,Candidate composite business key; never standalone primary key
+level,Level,level,CHAR(2),NOT NULL,Candidate composite business key; fixed to 02
+b2i201,item_201 mixed activity,b2i201,CHAR(1),NULL,Digital/industry support code
+b2i202a,Major Activity NIC Code 2008 (2 digit),b2i202a,CHAR(2),NULL,Major industry 2-digit index
+b2i202b,Major Activity NIC Code 2008 (5 digit),b2i202b,CHAR(5),NULL,Major industry 5-digit index
+b2i204,Type of ownership during last 365 days,b2i204,CHAR(1),NULL,Ownership characteristic
+b2i213,Establishment type during the reference period,b2i213,CHAR(1),NULL,Hired-worker/own-account characteristic
+b2i216,Nature of operation,b2i216,CHAR(1),NULL,Operation nature characteristic
+b2i217,Number of months operated during the last 365 days,b2i217,TINYINT UNSIGNED,NULL,Operating-month validation; range 1-12
+b2i222,Did the establishment use computers during last 365 days,b2i222,CHAR(1),NULL,Computer digital indicator 1=yes 2=no
+b2i223,Did the establishment use internet during last 365 days,b2i223,CHAR(1),NULL,Internet digital indicator 1=yes 2=no
+mlt,MLT multiplier,mlt,DECIMAL(20,0) UNSIGNED,NOT NULL,Survey weight; never an identifier

@@ -1,0 +1,19 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-GB
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["enterprisepulse_v1 asuse_l02_v1"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table 'enterprisepulse_v1 asuse_l02_v1'
+
+ref cultureInfo en-US
+

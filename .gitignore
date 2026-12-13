@@ -1,0 +1,26 @@
+# Raw and processed survey datasets (not redistributed)
+data/raw/
+data/processed/
+
+# Python virtual environment and bytecode caches
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Power BI binary packages and local PBIP cache/settings
+*.pbix
+**/.pbi/cache.abf
+**/.pbi/localSettings.json
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Local IDE, OS, and temporary files
+.vscode/
+.idea/
+*.tmp
+*.log
+Thumbs.db
+.DS_Store

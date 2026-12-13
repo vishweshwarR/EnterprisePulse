@@ -1,0 +1,9 @@
+﻿check_category,check_name,status,observed,expected,limitation
+STRUCTURE,row_count,PASSED,712651,712651,No row filtering or sampling was used.
+STRUCTURE,column_count,PASSED,23,23,
+STRUCTURE,selected_column_names,PASSED,fsu; sch; sec; nssreg; dist; strm; sstrm; subrnd; sro; segno; sss; estno; level; b2i201; b2i202a; b2i202b; b2i204; b2i213; b2i216; b2i217; b2i222; b2i223; mlt,fsu; sch; sec; nssreg; dist; strm; sstrm; subrnd; sro; segno; sss; estno; level; b2i201; b2i202a; b2i202b; b2i204; b2i213; b2i216; b2i217; b2i222; b2i223; mlt,
+STRUCTURE,parquet_readable,PASSED,read successfully,read successfully,
+DUPLICATES,exact_full_row_duplicates,PASSED,0,0,No row was removed.
+RELATIONSHIP,candidate_establishment_key_uniqueness_within_l02,PASSED,0,0,Scoped L02 test passed; no official primary key or cross-level relationship is established.
+RELATIONSHIP,cross_level_relationship_validation,UNVERIFIED,not tested,referential relationships validated,Only the L02 Parquet was assessed.
+DUPLICATES,candidate_establishment_key_duplicate_extra_rows,PASSED,0,0,Scoped L02 result: no repeats in the candidate 13-field key.

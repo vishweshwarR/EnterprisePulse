@@ -1,0 +1,15 @@
+﻿column,non_numeric_count,missing_count,minimum,maximum,status,limitation
+fsu,0,0,0,99999,PASS,
+nssreg,0,0,11,371,PASS,
+dist,0,0,1,75,PASS,
+strm,0,0,1,99,PASS,
+sstrm,0,0,1,4,PASS,
+subrnd,0,0,1,4,PASS,
+sro,0,0,110,3613,PASS,
+segno,0,0,1,9,PASS,
+sss,0,0,1,18,PASS,
+estno,0,0,1,371,PASS,
+b2i202a,0,0,1,96,PASS,
+b2i202b,0,0,1632,96999,PASS,
+b2i217,0,0,1,12,PASS,Expected whole-number operating months 0-12.
+mlt,0,0,25,5595384,PASS,Final multiplier should be numeric and positive for basic validity.

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "EnterprisePulse"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "81f17581-5513-4627-a1b4-b1b3e1ec44b2"
+  }
+}

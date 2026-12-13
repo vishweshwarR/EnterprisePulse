@@ -1,0 +1,7 @@
+﻿analysis,key_fields,observed,status,limitation
+exact_duplicate_rows,all 23 columns,0,PASS,Duplicate rows do not establish invalid relationships.
+exact_duplicate_row_participants,all 23 columns,0,PASS,All rows in a duplicate group participate in this count.
+candidate_establishment_duplicate_rows,fsu;sch;sec;nssreg;dist;strm;sstrm;subrnd;sro;segno;sss;estno;level,0,PASS,This test establishes uniqueness only within the 23-column L02 V1 dataset; it is not an official global key.
+candidate_establishment_duplicate_extra_rows,fsu;sch;sec;nssreg;dist;strm;sstrm;subrnd;sro;segno;sss;estno;level,0,PASS,Extra rows beyond first occurrence; official cross-level relationships remain unverified.
+estno_duplicate_participants,estno,712610,WARNING,Establishment number is not tested as a global or scoped unique key.
+candidate_key_distinct_groups,fsu;sch;sec;nssreg;dist;strm;sstrm;subrnd;sro;segno;sss;estno;level,712651,UNVERIFIED,Distinct group count is descriptive only.

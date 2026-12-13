@@ -1,0 +1,98 @@
+-- EnterprisePulse V1 - unweighted DAX measures
+-- Paste these measures into the asuse_l02_v1 table in Power BI Desktop.
+-- Percentages are descriptive sample-record percentages, not official estimates.
+
+Total Establishments =
+COUNTROWS ( 'asuse_l02_v1' )
+
+Computer Use Records =
+CALCULATE (
+    [Total Establishments],
+    'asuse_l02_v1'[b2i222] = "1"
+)
+
+Internet Use Records =
+CALCULATE (
+    [Total Establishments],
+    'asuse_l02_v1'[b2i223] = "1"
+)
+
+Computer Use % =
+DIVIDE (
+    [Computer Use Records],
+    [Total Establishments],
+    0
+)
+
+Internet Use % =
+DIVIDE (
+    [Internet Use Records],
+    [Total Establishments],
+    0
+)
+
+Both Computer and Internet Records =
+CALCULATE (
+    [Total Establishments],
+    'asuse_l02_v1'[b2i222] = "1",
+    'asuse_l02_v1'[b2i223] = "1"
+)
+
+Both Computer and Internet % =
+DIVIDE (
+    [Both Computer and Internet Records],
+    [Total Establishments],
+    0
+)
+
+Neither Computer nor Internet Records =
+CALCULATE (
+    [Total Establishments],
+    'asuse_l02_v1'[b2i222] = "2",
+    'asuse_l02_v1'[b2i223] = "2"
+)
+
+Neither Computer nor Internet % =
+DIVIDE (
+    [Neither Computer nor Internet Records],
+    [Total Establishments],
+    0
+)
+
+Computer Only Records =
+CALCULATE (
+    [Total Establishments],
+    'asuse_l02_v1'[b2i222] = "1",
+    'asuse_l02_v1'[b2i223] = "2"
+)
+
+Computer Only % =
+DIVIDE (
+    [Computer Only Records],
+    [Total Establishments],
+    0
+)
+
+Internet Only Records =
+CALCULATE (
+    [Total Establishments],
+    'asuse_l02_v1'[b2i222] = "2",
+    'asuse_l02_v1'[b2i223] = "1"
+)
+
+Internet Only % =
+DIVIDE (
+    [Internet Only Records],
+    [Total Establishments],
+    0
+)
+
+Unexpected or Missing Computer Records =
+CALCULATE (
+    [Total Establishments],
+    FILTER (
+        'asuse_l02_v1',
+        'asuse_l02_v1'[b2i222] <> "1"
+            && 'asuse_l02_v1'[b2i222] <> "2"
+    )
+)

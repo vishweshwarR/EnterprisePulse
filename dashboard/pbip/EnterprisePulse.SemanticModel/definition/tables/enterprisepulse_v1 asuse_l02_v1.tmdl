@@ -1,0 +1,253 @@
+table 'enterprisepulse_v1 asuse_l02_v1'
+	lineageTag: ab695fd1-9854-48f1-9783-2de0e55dd894
+
+	measure 'Total Records' = COUNTROWS('enterprisepulse_v1 asuse_l02_v1')
+		formatString: 0
+		lineageTag: 2294b481-b50c-42af-97ee-3202b76d79ee
+
+	measure 'Computer Users' = CALCULATE(COUNTROWS('enterprisepulse_v1 asuse_l02_v1'), 'enterprisepulse_v1 asuse_l02_v1'[b2i222] = "1")
+		formatString: 0
+		lineageTag: 9f3bef98-8af8-42f8-9413-d05aca9c8998
+
+	measure 'Computer Adoption %' = DIVIDE([Computer Users], [Total Records], 0)
+		formatString: 0.00%
+		lineageTag: d47c2e27-1133-4ebc-928e-583c15644b9e
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Internet Users' = CALCULATE(COUNTROWS('enterprisepulse_v1 asuse_l02_v1'), 'enterprisepulse_v1 asuse_l02_v1'[b2i223] = "1")
+		formatString: 0
+		lineageTag: 735f3356-894f-4f0f-ba26-b3921124506c
+
+	measure 'Internet Adoption %' = DIVIDE([Internet Users], [Total Records], 0)
+		formatString: 0.00%
+		lineageTag: 3aa1cfed-2a49-42e5-bc98-a895d557022c
+
+	column source_record_id
+		dataType: int64
+		formatString: 0
+		lineageTag: cfd272cb-e959-41a4-944d-9ce8a6be1869
+		summarizeBy: sum
+		sourceColumn: source_record_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column fsu
+		dataType: string
+		lineageTag: 8915b23f-44ae-4dbd-aae2-28a12de32047
+		summarizeBy: none
+		sourceColumn: fsu
+
+		annotation SummarizationSetBy = Automatic
+
+	column sch
+		dataType: string
+		lineageTag: 3bffc75a-f31d-41b8-bd44-b2784d7811ec
+		summarizeBy: none
+		sourceColumn: sch
+
+		annotation SummarizationSetBy = Automatic
+
+	column sec
+		dataType: string
+		lineageTag: 03a7fa10-d7d5-431b-b332-e17fcae01252
+		summarizeBy: none
+		sourceColumn: sec
+
+		annotation SummarizationSetBy = Automatic
+
+	column nssreg
+		dataType: string
+		lineageTag: 3d7f9c94-ea18-494a-b2e1-33307e65a609
+		summarizeBy: none
+		sourceColumn: nssreg
+
+		annotation SummarizationSetBy = Automatic
+
+	column dist
+		dataType: string
+		lineageTag: 3f1f8b6a-7bab-402c-ba4f-030d6898aad5
+		summarizeBy: none
+		sourceColumn: dist
+
+		annotation SummarizationSetBy = Automatic
+
+	column strm
+		dataType: string
+		lineageTag: bde01fed-d746-4ce2-8040-6cc957a246b5
+		summarizeBy: none
+		sourceColumn: strm
+
+		annotation SummarizationSetBy = Automatic
+
+	column sstrm
+		dataType: string
+		lineageTag: 81862649-e6e4-4473-84fe-ffdf764cda80
+		summarizeBy: none
+		sourceColumn: sstrm
+
+		annotation SummarizationSetBy = Automatic
+
+	column subrnd
+		dataType: string
+		lineageTag: 03b79623-25b4-4f08-96fd-45608e6793da
+		summarizeBy: none
+		sourceColumn: subrnd
+
+		annotation SummarizationSetBy = Automatic
+
+	column sro
+		dataType: string
+		lineageTag: 491761a6-2dcd-4508-96cd-15d6871012b6
+		summarizeBy: none
+		sourceColumn: sro
+
+		annotation SummarizationSetBy = Automatic
+
+	column segno
+		dataType: string
+		lineageTag: 9ade77dd-0cff-4b41-a434-1dc1be0a5b47
+		summarizeBy: none
+		sourceColumn: segno
+
+		annotation SummarizationSetBy = Automatic
+
+	column sss
+		dataType: string
+		lineageTag: 0b46351a-9325-4027-925b-9a92223f4199
+		summarizeBy: none
+		sourceColumn: sss
+
+		annotation SummarizationSetBy = Automatic
+
+	column estno
+		dataType: string
+		lineageTag: 1e4b4605-181a-4f53-bb36-30096d6f9f14
+		summarizeBy: none
+		sourceColumn: estno
+
+		annotation SummarizationSetBy = Automatic
+
+	column level
+		dataType: string
+		lineageTag: 406ed99b-5786-4a18-b815-9f5283a76880
+		summarizeBy: none
+		sourceColumn: level
+
+		annotation SummarizationSetBy = Automatic
+
+	column b2i201
+		dataType: string
+		lineageTag: 3bf5acf3-126d-4205-9d42-24ae8838165e
+		summarizeBy: none
+		sourceColumn: b2i201
+
+		annotation SummarizationSetBy = Automatic
+
+	column b2i202a
+		dataType: string
+		lineageTag: 37c91035-9d5c-4419-b927-5e726a28636c
+		summarizeBy: none
+		sourceColumn: b2i202a
+
+		annotation SummarizationSetBy = Automatic
+
+	column b2i202b
+		dataType: string
+		lineageTag: 264af903-9641-4657-8bed-47988151b0cb
+		summarizeBy: none
+		sourceColumn: b2i202b
+
+		annotation SummarizationSetBy = Automatic
+
+	column b2i204
+		dataType: string
+		lineageTag: 6af06e9a-1e2a-4048-88f2-f10eb6edf29b
+		summarizeBy: none
+		sourceColumn: b2i204
+
+		annotation SummarizationSetBy = Automatic
+
+	column b2i213
+		dataType: string
+		lineageTag: 1bea4445-a372-46af-af08-3fa8632baf9c
+		summarizeBy: none
+		sourceColumn: b2i213
+
+		annotation SummarizationSetBy = Automatic
+
+	column b2i216
+		dataType: string
+		lineageTag: 918441f8-113b-4773-a77e-1244d627174b
+		summarizeBy: none
+		sourceColumn: b2i216
+
+		annotation SummarizationSetBy = Automatic
+
+	column b2i217
+		dataType: int64
+		formatString: 0
+		lineageTag: 608c1728-2f78-4621-96fa-0709b352f622
+		summarizeBy: sum
+		sourceColumn: b2i217
+
+		annotation SummarizationSetBy = Automatic
+
+	column b2i222
+		dataType: string
+		lineageTag: 9a07c784-d4fc-4776-9933-9057d51973f7
+		summarizeBy: none
+		sourceColumn: b2i222
+
+		annotation SummarizationSetBy = Automatic
+
+	column b2i223
+		dataType: string
+		lineageTag: c46e288e-81ac-41a5-b6be-b148ae04c572
+		summarizeBy: none
+		sourceColumn: b2i223
+
+		annotation SummarizationSetBy = Automatic
+
+	column mlt
+		dataType: double
+		lineageTag: f2274b83-2386-4ecb-9e66-3599e32a27ed
+		summarizeBy: sum
+		sourceColumn: mlt
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Sector Label' = SWITCH('enterprisepulse_v1 asuse_l02_v1'[sec], "1", "Rural", "2", "Urban", "Other/Missing")
+		dataType: string
+		lineageTag: 9f4e2a11-7c3b-4d8e-a102-112233445501
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Computer Usage' = SWITCH('enterprisepulse_v1 asuse_l02_v1'[b2i222], "1", "Yes", "2", "No", "Other/Missing")
+		dataType: string
+		lineageTag: 9f4e2a11-7c3b-4d8e-a102-112233445502
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Internet Usage' = SWITCH('enterprisepulse_v1 asuse_l02_v1'[b2i223], "1", "Yes", "2", "No", "Other/Missing")
+		dataType: string
+		lineageTag: 9f4e2a11-7c3b-4d8e-a102-112233445503
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'enterprisepulse_v1 asuse_l02_v1' = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost:3306", "enterprisepulse_v1", [ReturnSingleDatabase=true]),
+				    enterprisepulse_v1_asuse_l02_v1 = Source{[Schema="enterprisepulse_v1",Item="asuse_l02_v1"]}[Data]
+				in
+				    enterprisepulse_v1_asuse_l02_v1
+
+	annotation PBI_ResultType = Table
+
